@@ -1,0 +1,15 @@
+/* Please define your custom styles here */
+/* スマホ（iPhone Safari）でボタンの文字が白く同化するのを防ぐ */
+button,
+input[type="submit"],
+.page-item-submit button {
+  background-color: #2b6cb0 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 12px 24px !important;
+  font-size: 16px !important;
+  font-weight: bold !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
